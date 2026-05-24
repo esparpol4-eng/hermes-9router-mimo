@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.local
+.venv
+venv/
+ENV/
+
+# Secrets
+*.secret
+*.key
+*-real.json
+*-real.yaml
+.9router/
+.hermes/
+config.real.*
+
+# Build / cache
+node_modules/
+dist/
+build/
+.cache/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

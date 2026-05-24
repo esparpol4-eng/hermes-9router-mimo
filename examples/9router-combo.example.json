@@ -1,0 +1,57 @@
+{
+  "_comment": "Sanitized combo config — MiMo as Tier 1, sequential fallback through 6 secondary tiers. Drop into 9Router's combos.json or insert via the dashboard's 'Create Combo' UI.",
+  "name": "primary-with-fallback",
+  "description": "MiMo-first sequential fallback combo. First successful tier wins.",
+  "roundRobin": false,
+  "tiers": [
+    {
+      "tier": 1,
+      "provider": "mimo",
+      "model": "mimo-v2.5-pro",
+      "role": "PRIMARY",
+      "notes": "Reasoning-capable Chinese LLM. ~1.7s p50 latency from SGP-region VPS. Generous 100T plan quota."
+    },
+    {
+      "tier": 2,
+      "provider": "pioneer",
+      "model": "model-id",
+      "role": "fallback",
+      "notes": "Paid pioneer tier — second fastest after MiMo."
+    },
+    {
+      "tier": 3,
+      "provider": "freemodel",
+      "model": "model-id",
+      "role": "fallback",
+      "notes": "FreeModel OpenAI-compatible endpoint (https://api.freemodel.dev/v1)."
+    },
+    {
+      "tier": 4,
+      "provider": "kiro",
+      "model": "claude-opus-4.7",
+      "role": "fallback",
+      "notes": "Anthropic Claude Opus via Kiro OAuth — slow but smart."
+    },
+    {
+      "tier": 5,
+      "provider": "kiro",
+      "model": "claude-sonnet-4.6",
+      "role": "fallback",
+      "notes": "Anthropic Claude Sonnet via Kiro OAuth — balance."
+    },
+    {
+      "tier": 6,
+      "provider": "openrouter",
+      "model": "openai/gpt-oss-120b:free",
+      "role": "fallback",
+      "notes": "OpenRouter free tier — large open-source backup."
+    },
+    {
+      "tier": 7,
+      "provider": "gemini",
+      "model": "gemini-2.5-flash-lite",
+      "role": "fallback",
+      "notes": "Google Gemini Flash — last-resort fast model."
+    }
+  ]
+}

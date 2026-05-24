@@ -1,0 +1,148 @@
+=== Daily usage JSON ===
+[
+  {
+    "date": "2026-05-14",
+    "requests": 163,
+    "promptTokens": 2507369,
+    "completionTokens": 7870,
+    "totalTokens": 2515239
+  },
+  {
+    "date": "2026-05-15",
+    "requests": 452,
+    "promptTokens": 7242618,
+    "completionTokens": 22266,
+    "totalTokens": 7264884
+  },
+  {
+    "date": "2026-05-16",
+    "requests": 1484,
+    "promptTokens": 20059389,
+    "completionTokens": 80038,
+    "totalTokens": 20139427
+  },
+  {
+    "date": "2026-05-17",
+    "requests": 2256,
+    "promptTokens": 54720849,
+    "completionTokens": 170130,
+    "totalTokens": 54890979
+  },
+  {
+    "date": "2026-05-18",
+    "requests": 1176,
+    "promptTokens": 30874337,
+    "completionTokens": 77270,
+    "totalTokens": 30951607
+  },
+  {
+    "date": "2026-05-19",
+    "requests": 573,
+    "promptTokens": 11436438,
+    "completionTokens": 33007,
+    "totalTokens": 11469445
+  },
+  {
+    "date": "2026-05-20",
+    "requests": 683,
+    "promptTokens": 14083583,
+    "completionTokens": 37639,
+    "totalTokens": 14121222
+  },
+  {
+    "date": "2026-05-21",
+    "requests": 676,
+    "promptTokens": 18921498,
+    "completionTokens": 204187,
+    "totalTokens": 19125685
+  },
+  {
+    "date": "2026-05-22",
+    "requests": 404,
+    "promptTokens": 8317598,
+    "completionTokens": 121226,
+    "totalTokens": 8438824
+  },
+  {
+    "date": "2026-05-23",
+    "requests": 404,
+    "promptTokens": 9313478,
+    "completionTokens": 147858,
+    "totalTokens": 9461336
+  },
+  {
+    "date": "2026-05-24",
+    "requests": 503,
+    "promptTokens": 14905395,
+    "completionTokens": 154557,
+    "totalTokens": 15059952
+  }
+]
+=== Model breakdown ===
+{
+  "claude-haiku-4.5": {
+    "success": 0,
+    "error": 12
+  },
+  "claude-opus-4.7": {
+    "success": 122,
+    "error": 120
+  },
+  "claude-sonnet-4.5": {
+    "success": 0,
+    "error": 13
+  },
+  "claude-sonnet-4.6": {
+    "success": 0,
+    "error": 13
+  },
+  "gemini-2.5-flash-lite": {
+    "success": 0,
+    "error": 8
+  },
+  "gpt-5.5": {
+    "success": 130,
+    "error": 33
+  },
+  "mimo-v2-flash": {
+    "success": 0,
+    "error": 20
+  },
+  "mimo-v2.5": {
+    "success": 4,
+    "error": 0
+  },
+  "mimo-v2.5-pro": {
+    "success": 417,
+    "error": 33
+  },
+  "model-id": {
+    "success": 38,
+    "error": 1
+  },
+  "openai/gpt-oss-120b:free": {
+    "success": 24,
+    "error": 12
+  }
+}
+=== Recent requests by day ===
+{
+  "2026-05-24": {
+    "mimo-v2.5-pro": 424,
+    "claude-opus-4.7": 134,
+    "model-id": 39,
+    "openai/gpt-oss-120b:free": 36,
+    "gpt-5.5": 24,
+    "mimo-v2-flash": 20,
+    "claude-sonnet-4.6": 13,
+    "claude-sonnet-4.5": 13,
+    "claude-haiku-4.5": 12,
+    "gemini-2.5-flash-lite": 8,
+    "mimo-v2.5": 4
+  },
+  "2026-05-23": {
+    "gpt-5.5": 139,
+    "claude-opus-4.7": 108,
+    "mimo-v2.5-pro": 26
+  }
+}

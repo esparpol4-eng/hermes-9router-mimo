@@ -1,0 +1,57 @@
+{
+  "results": [
+    {
+      "prompt": "Jelaskan 3 keunggulan utama MiMo v2.5-pro dibanding model open-source lain dalam 3 poin singkat.",
+      "status_code": 200,
+      "latency_seconds": 11.876,
+      "model": "mimo-v2.5-pro",
+      "content": "Berikut 3 keunggulan utama MiMo v2.5-pro:\n\n1. **Integrasi Ekosistem Xiaomi**  \n   Dioptimalkan untuk bekerja mulus dengan perangkat dan layanan Xiaomi, memungkinkan pengalaman pengguna yang lebih terpadu di ekosistem smart home dan perangkat mobile.\n\n2. **Efisiensi di Perangkat Mobile/IoT**  \n   Dirancang dengan fokus pada kinerja tinggi namun hemat sumber daya (memori, daya), sehingga lebih andal untuk dijalankan pada smartphone, perangkat IoT, dan edge computing.\n\n3. **Fine-tuning Domain Khusus**  \n   Telah dilatih ulang (fine-tuned) secara mendalam pada data relevan untuk tugas-tugas spesif",
+      "usage": {
+        "prompt_tokens": 2052,
+        "completion_tokens": 453,
+        "total_tokens": 2505,
+        "prompt_tokens_details": {},
+        "completion_tokens_details": {
+          "reasoning_tokens": 240
+        }
+      },
+      "captured_at": "2026-05-24T08:39:47.635215+00:00"
+    },
+    {
+      "prompt": "Apa itu reasoning token? Jelaskan dalam 2 kalimat.",
+      "status_code": 200,
+      "latency_seconds": 6.369,
+      "model": "mimo-v2.5-pro",
+      "content": "Reasoning token adalah token-token internal yang digunakan oleh model AI untuk melakukan proses berpikir atau bernalar secara langkah demi langkah sebelum menghasilkan jawaban akhir. Token-token ini membantu model memecah masalah kompleks menjadi langkah-langkah logis, namun biasanya tidak ditampilkan kepada pengguna karena berfungsi sebagai \"proses belakang layar.\"",
+      "usage": {
+        "prompt_tokens": 2035,
+        "completion_tokens": 97,
+        "total_tokens": 2132,
+        "prompt_tokens_details": {},
+        "completion_tokens_details": {
+          "reasoning_tokens": 8
+        }
+      },
+      "captured_at": "2026-05-24T08:39:54.004709+00:00"
+    },
+    {
+      "prompt": "Mengapa kamu cocok dijadikan tier-1 dalam multi-model AI gateway?",
+      "status_code": 200,
+      "latency_seconds": 17.533,
+      "model": "mimo-v2.5-pro",
+      "content": "# MiMo sebagai Tier-1 dalam Multi-Model AI Gateway\n\n## Konsep Tier-1\n\nDalam arsitektur multi-model gateway, **tier-1** berperan sebagai **frontline handler** — model pertama yang menerima semua request dan memutuskan: *handle sendiri* atau *escalate ke tier yang lebih tinggi*.\n\n## Alasan Saya Cocok\n\n### ⚡ Latensi & Throughput\n- Response time rendah untuk query rutin\n- Mampu menangani volume request tinggi\n- Cocok untuk tugas: ringkasan, klasifikasi, ekstraksi, Q&A sederhana\n\n### 💰 Efisiensi Biaya\n- Menyaring **80% request sederhana** tanpa perlu memanggil model tier-2/3 yang lebih mahal\n- ROI ",
+      "usage": {
+        "prompt_tokens": 2038,
+        "completion_tokens": 600,
+        "total_tokens": 2638,
+        "prompt_tokens_details": {},
+        "completion_tokens_details": {
+          "reasoning_tokens": 226
+        }
+      },
+      "captured_at": "2026-05-24T08:40:11.538161+00:00"
+    }
+  ],
+  "gateway": "http://localhost:20128/v1/chat/completions",
+  "tested_via": "SSH tunnel from Devin VM to Tencent VPS"
+}

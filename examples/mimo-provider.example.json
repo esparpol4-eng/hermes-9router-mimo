@@ -1,0 +1,28 @@
+{
+  "_comment": "Sanitized provider config for 9Router. Replace YOUR_MIMO_TP_KEY with the real key from https://platform.xiaomimimo.com/. Multiple accounts can be added for higher RPM via round-robin.",
+  "provider": "mimo",
+  "displayName": "Xiaomi MiMo (Token Plan)",
+  "providerType": "openai-compatible",
+  "baseUrl": "https://token-plan-sgp.xiaomimimo.com/v1",
+  "accounts": [
+    {
+      "label": "primary",
+      "apiKey": "tp-YOUR_MIMO_TP_KEY_HERE"
+    }
+  ],
+  "models": [
+    "mimo-v2.5-pro",
+    "mimo-v2.5",
+    "mimo-v2-flash",
+    "mimo-v2-omni"
+  ],
+  "headers": {},
+  "timeoutMs": 30000,
+  "priority": 1,
+  "notes": [
+    "mimo-v2.5-pro is a reasoning model. Set max_tokens >= 800 in client requests.",
+    "mimo-v2-flash is the non-reasoning fast variant — use for short-reply commands.",
+    "mimo-v2-omni supports multimodal (vision) input.",
+    "The 'Test Connection' button in the 9Router dashboard will show 'error' cosmetically because MiMo does not implement a /test endpoint. Chat completions work fine regardless."
+  ]
+}
